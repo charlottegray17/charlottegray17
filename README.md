@@ -31,7 +31,7 @@ Google Apps Script · Google Sheets (formulas, dashboards) · Google Forms · Gm
 
 ### Elsewhere
 
-✈️ I write about travel and life at **[shesupandaway.com](https://shesupandaway.com)**<!--
+✈️ I write about travel and life at **[shesupandaway.com](https://shesupandaway.com)**
 
 
 
