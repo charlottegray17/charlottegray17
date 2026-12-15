@@ -10,6 +10,7 @@ I'm not a software engineer by background. I design the system, set the rules an
 - **[Ash](https://github.com/charlottegray17/ash-desktop-companion):** an animated desktop companion for my Mac workday that nudges me to drink water, stretch and rest my eyes, and keeps an honest timesheet.
 - **[Travel Archive](https://github.com/charlottegray17/travel-archive):** ten years of travel rebuilt from the metadata in 119,000 photos, turned into a formula-driven Google Sheets dashboard and a blog feature. [Read the story →](https://shesupandaway.com/the-travel-archive/)
 - **[She's Up and Away editorial plugin](https://github.com/charlottegray17/shes-up-and-away-editorial):** a custom WordPress plugin that turned my travel blog into a scrapbook, with Polaroid blocks, a one-shortcode archive of every post and an airmail footer. [See it live →](https://shesupandaway.com/archive/)
+- **[Job Concierge](https://github.com/charlottegray17/job-concierge):** a personal research agent for job hunting. A Claude scheduled task scans trusted sources twice a week, confirms every role is still open on the company's own site, and ranks the best matches in Google Sheets with a reason each one fits.
 
 ### What I work with
 
