@@ -25,7 +25,6 @@ Google Apps Script · Google Sheets (formulas, dashboards) · Google Forms · Gm
 - 🤔 I'm looking for help with honest feedback on my projects, especially from people who build things properly
 - 💬 Ask me about building useful tools with Claude without a software engineering background, or where to travel next
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/charlottegraycreative) · [shesupandaway.com](https://shesupandaway.com)
-- 😄 Pronouns: she/her
 - ⚡ Fun fact: a sassy cartoon firefighter lives on my desktop and tells me off if I forget to drink water
 
 
