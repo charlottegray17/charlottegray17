@@ -6,8 +6,7 @@ I'm not a software engineer by background. I design the system, set the rules an
 
 ### Featured projects
 
-- **[Life Tracker](https://github.com/charlottegray17/life-tracker):** a daily check-in that comes to you. Google Forms + Sheets + Apps Script, with evening reminder emails, streaks, weekly targets and a self-building dashboard.
-- **[Make Your Own University](https://github.com/charlottegray17/make-your-own-university):** run your year like a university. A single-file goal-tracking app with a Major and Minors each term, a weekly syllabus and a transcript. [Live demo →](https://charlottegray17.github.io/make-your-own-university/)
+- **[Make Your Own University](https://github.com/charlottegray17/make-your-own-university):** run your year like a university. A single-file planner app (a Major and Minors each term, a weekly syllabus and a transcript) paired with a Google Forms + Sheets + Apps Script habit tracker that emails you each evening and builds its own dashboard. Use either half, or connect them. [Live demo →](https://charlottegray17.github.io/make-your-own-university/)
 - **[Ash](https://github.com/charlottegray17/ash-desktop-companion):** an animated desktop companion for my Mac workday that nudges me to drink water, stretch and rest my eyes, and keeps an honest timesheet.
 
 ### What I work with
